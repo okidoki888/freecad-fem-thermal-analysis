@@ -1,0 +1,4 @@
+h_W_m2K,Tmin_K,Tmax_K,dT_K,P_total_W,Tamb_K,heat_face,heat_area_m2,q_W_m2,fcstd
+5.0,366.511,366.516,0.0049999999999954525,20.0,298.15,Face5,0.011730000000000003,1705.029838022165,/Users/sergejbarysnikov/Documents/lab/проектирование/models/generated/nic_shroud_fem_h_5.FCStd
+10.0,332.329,332.334,0.0049999999999954525,20.0,298.15,Face5,0.011730000000000003,1705.029838022165,/Users/sergejbarysnikov/Documents/lab/проектирование/models/generated/nic_shroud_fem_h_10.FCStd
+20.0,315.239,315.243,0.004000000000019099,20.0,298.15,Face5,0.011730000000000003,1705.029838022165,/Users/sergejbarysnikov/Documents/lab/проектирование/models/generated/nic_shroud_fem_h_20.FCStd
