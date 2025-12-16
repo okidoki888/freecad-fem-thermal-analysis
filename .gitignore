@@ -1,0 +1,44 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+venv/
+env/
+ENV/
+*.egg-info/
+dist/
+build/
+
+# FreeCAD
+*.FCStd
+*.FCStd1
+
+# Results (large files)
+results/vtu/*.vtu
+results/vtu/*.csv
+results/figures/*.png
+results/screens/*.png
+models/generated/*.FCStd
+
+# Logs
+*.log
+results/tables/fem_run_log.txt
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Temporary files
+*.tmp
+*.bak
+*.cache
+
